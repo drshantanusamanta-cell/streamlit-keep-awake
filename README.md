@@ -53,8 +53,9 @@ Edit the `cron` line in `.github/workflows/keep-awake.yml`. Times are **UTC** (I
 
 | Want | cron |
 |---|---|
+| Every hour (current — GitHub skips many runs) | `17 * * * *` |
 | Every 4 h | `17 */4 * * *` |
-| Every 6 h (default) | `17 */6 * * *` |
+| Every 6 h | `17 */6 * * *` |
 | Every 8 h | `17 */8 * * *` |
 | 3 runs/day, ~10 h apart | `17 0,10,20 * * *` |
 

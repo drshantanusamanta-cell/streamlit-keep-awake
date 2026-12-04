@@ -20,7 +20,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 WAKE_TEXT = "Yes, get this app back up"
-BOOT_WAIT_S = 180        # max wait for an app to finish loading after the visit / wake-up
+BOOT_WAIT_S = 300        # max wait for an app to finish loading after the visit / wake-up
 POLL_S = 5
 STAY_S = 15              # stay connected after it loads, so the visit counts
 RETRY_PAUSE_S = 60
