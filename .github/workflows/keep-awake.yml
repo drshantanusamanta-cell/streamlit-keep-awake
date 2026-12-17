@@ -2,9 +2,9 @@ name: Keep Streamlit apps awake
 
 on:
   schedule:
-    # GitHub drops many scheduled runs under load, so ask hourly:
-    # even if most are skipped, apps get visited well inside the 12-h sleep window.
-    - cron: "17 * * * *"     # every hour at :17 (UTC)
+    # Every 3 hours (8 runs a day). GitHub can skip scheduled runs under load; with 8 chances
+    # a day, apps are still normally visited well inside Streamlit's 12-hour sleep window.
+    - cron: "17 */3 * * *"   # 00:17, 03:17, 06:17 ... UTC  (05:47, 08:47, 11:47 ... IST)
   workflow_dispatch:          # manual "Run workflow" button
 
 permissions:
