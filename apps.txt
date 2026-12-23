@@ -18,3 +18,4 @@ https://fii-dii-tracker.streamlit.app/
 https://swing-suitability-scanner.streamlit.app/
 https://nifty-peg-z.streamlit.app/
 https://nifty500-valuation-momentum-investing-scanner.streamlit.app/
+https://sector-swing-board-2026.streamlit.app/
